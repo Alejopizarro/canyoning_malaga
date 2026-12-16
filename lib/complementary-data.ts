@@ -5,6 +5,7 @@ import {
   eBikeMarbellaImages,
   eBikeMarbellaMainImage,
 } from "./e-bike-marbella-images";
+import { tajoNegroImages, tajoNegroMainImage } from "./tajo-negro-images";
 
 type ComplementaryData = Omit<
   Excursion,
@@ -833,6 +834,28 @@ export const complementaryData: Record<string, ComplementaryData> = {
     duration: 6.5,
     minimumAge: 11,
     ubication: "Marbella, Málaga",
+    isDisponible: true,
+  },
+
+  "tajo-negro": {
+    subtitle:
+      "Tajo Negro Hiking Tour in Marbella: The Smart Alternative to La Concha Peak",
+    description:
+      "Guided 3-hour loop to Tajo Negro peak (1,085m) in Sierra Blanca. 360º views of Marbella, Gibraltar and Africa without the long climb to La Concha.",
+    videoYoutube: "",
+    days: "All year!",
+    mainImage: tajoNegroMainImage,
+    images: tajoNegroImages,
+    isOffer: false,
+    rating: { value: 0, reviews: 0 },
+    level: "moderate",
+    specialPrice: "Minimum 2 people. Available on Friday",
+    province: "Málaga",
+    category: "Hiking",
+    categoryPath: "hiking",
+    duration: 3,
+    minimumAge: 8,
+    ubication: "Refugio de Juanar, Ojén",
     isDisponible: true,
   },
 
