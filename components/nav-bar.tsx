@@ -5,21 +5,34 @@ import ItemsMenuMobile from "./items-menu-mobile";
 import MenuDesktop from "./menu-desktop";
 import { getExcursions } from "@/lib/activities";
 
+// Hiking activities shown first in the menu, in this order. The rest keep the
+// order of the Google Sheet.
+const HIKING_MENU_ORDER = ["la-concha", "tajo-negro"];
+
+const hikingMenuPosition = (slug: string) => {
+  const index = HIKING_MENU_ORDER.indexOf(slug);
+  return index === -1 ? HIKING_MENU_ORDER.length : index;
+};
+
 const Navbar = async () => {
   // Obtener excursiones desde Google Sheets
   const excursions = await getExcursions();
 
+  // El menú solo muestra actividades con página publicada (isDisponible en
+  // lib/complementary-data.ts); el resto daría 404.
+  const menuExcursions = excursions.filter((exc) => exc.isDisponible);
+
   // Agrupar excursiones por categoría
-  const canyoningExcursions = excursions.filter(
+  const canyoningExcursions = menuExcursions.filter(
     (exc) => exc.category === "Canyoning",
   );
-  const viaFerrataExcursions = excursions.filter(
+  const viaFerrataExcursions = menuExcursions.filter(
     (exc) => exc.category === "Via Ferrata",
   );
-  const hikingExcursions = excursions.filter(
-    (exc) => exc.category === "Hiking",
-  );
-  const moreActivitiesExcursions = excursions.filter(
+  const hikingExcursions = menuExcursions
+    .filter((exc) => exc.category === "Hiking")
+    .sort((a, b) => hikingMenuPosition(a.slug) - hikingMenuPosition(b.slug));
+  const moreActivitiesExcursions = menuExcursions.filter(
     (exc) => exc.category === "More Activities",
   );
 

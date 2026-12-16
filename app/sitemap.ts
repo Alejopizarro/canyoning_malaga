@@ -34,6 +34,7 @@ const PAGE_UPDATED: Record<string, string> = {
   "/activities/e-bike-marbella": "2026-11-04",
   "/canyoning/guadalmina": "2026-11-04",
   "/hiking/la-concha": "2026-11-04",
+  "/hiking/tajo-negro": "2026-12-16",
   "/activities/kayak-puerto-banus": "2026-11-04",
   "/via-ferrata/casares": "2026-11-04",
 };
