@@ -2,6 +2,7 @@
 
 import { useCookieConsent } from "@/context/cookie-context";
 import { Settings } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 interface CookieSettingsButtonProps {
   // Variante del botón
@@ -53,7 +54,7 @@ export default function CookieSettingsButton({
     return (
       <button
         onClick={openSettings}
-        className={`text-sm text-gray-500 hover:text-green-600 transition-colors ${className}`}
+        className={cn("text-sm text-gray-500 hover:text-green-600 transition-colors cursor-pointer", className)}
       >
         {label}
       </button>

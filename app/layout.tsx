@@ -13,7 +13,6 @@ import GoogleTagManager, {
 import { Suspense } from "react";
 import CookieBanner from "@/components/cookie-banner";
 import CookieConsentModal from "@/components/ui/cookie-consent-modal";
-import CookieSettingsButton from "@/components/ui/cookie-settings-button";
 import BannerTop from "@/components/ui/banner-top";
 import { siteConfig } from "@/lib/site-config";
 
@@ -51,7 +50,6 @@ export default function RootLayout({
           <WhatsAppFloat />
           <CookieBanner />
           <CookieConsentModal />
-          <CookieSettingsButton />
         </CookieProvider>
       </body>
     </html>

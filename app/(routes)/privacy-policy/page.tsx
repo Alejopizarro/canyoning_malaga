@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CookieSettingsButton from "@/components/ui/cookie-settings-button";
 import { siteConfig, telHref, mailtoHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -293,6 +294,12 @@ export default function PrivacyPolicyPage() {
             </Link>
             .
           </p>
+          <div className="mt-4">
+            <CookieSettingsButton
+              variant="inline"
+              label="Manage Cookie Preferences"
+            />
+          </div>
         </section>
 
         {/* 9. Security */}

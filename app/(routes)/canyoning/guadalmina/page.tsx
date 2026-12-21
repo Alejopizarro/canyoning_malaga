@@ -18,6 +18,7 @@ import PrivateTourCTA from "@/components/private-tour";
 import CheckAvailabilityButton from "../../../../components/ui/check-availability-button";
 import TrustindexWidget from "@/components/trustindex-widget";
 import RainPolicyBanner from "@/components/rain-policy-banner";
+import GiftCardFloat from "@/components/gift-card-float";
 import {
   guadalminaMetadata,
   guadalminaFaqs,
@@ -181,6 +182,7 @@ export default async function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
 
+      <GiftCardFloat />
       <Hero excursion={excursionHero} />
       <div className="mx-4">
         <CheckAvailabilityButton />

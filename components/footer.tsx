@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import CookieSettingsButton from "@/components/ui/cookie-settings-button";
 import { activityPath, excursions } from "@/app/data";
 import {
   Facebook,
@@ -267,6 +268,10 @@ const Footer = () => {
               >
                 Cookies Policy
               </Link>
+              <CookieSettingsButton
+                variant="text"
+                className="text-gray-400 hover:text-primary"
+              />
             </div>
           </div>
         </div>
