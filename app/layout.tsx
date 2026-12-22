@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/nav-bar";
 import Footer from "@/components/footer";
 import WhatsAppFloat from "@/components/whatsapp-float";
+import GiftCardFloat from "@/components/gift-card-float";
 import { CookieProvider } from "@/context/cookie-context";
 import GoogleTagManager, {
   GoogleTagManagerNoScript,
@@ -47,6 +48,7 @@ export default function RootLayout({
           <Navbar />
           {children}
           <Footer />
+          <GiftCardFloat />
           <WhatsAppFloat />
           <CookieBanner />
           <CookieConsentModal />
